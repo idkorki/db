@@ -6,9 +6,9 @@ ROOT = os.path.dirname(HERE)                      # папка Avtoservis
 REPO = os.path.dirname(ROOT)
 TEMPLATE = os.path.join(REPO, 'Алексеев_ЯО_Отчёт по практическим работам №n шаблон.docx')
 
-STUDENT = 'Фамилия Имя Отчество'
+STUDENT = 'Новиков Александр Алексеевич'
 GROUP = 'ИКБО-XX-24'
-FILE_PREFIX = 'Фамилия_ИО'                        # префикс имён файлов отчётов
+FILE_PREFIX = 'Новиков_АА'                        # префикс имён файлов отчётов
 TEACHER_P1 = 'Брайловский Андрей Валерьевич'
 TEACHER = 'Черняускас Владислав Витаутович'
 DATE_BLANK = '«___» ____________ 2026 г.'
